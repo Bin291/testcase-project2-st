@@ -1,0 +1,201 @@
+Test Case ID,Testing Type,Test Scenario,Preconditions,Steps,Expected Result
+NM-SMK-001,Smoke,Verify core component 1 functionality,System is built,Launch application and check component,Component works as expected
+NM-SMK-002,Smoke,Verify core component 2 functionality,System is built,Launch application and check component,Component works as expected
+NM-SMK-003,Smoke,Verify core component 3 functionality,System is built,Launch application and check component,Component works as expected
+NM-SMK-004,Smoke,Verify core component 4 functionality,System is built,Launch application and check component,Component works as expected
+NM-SMK-005,Smoke,Verify core component 5 functionality,System is built,Launch application and check component,Component works as expected
+NM-SMK-006,Smoke,Verify core component 6 functionality,System is built,Launch application and check component,Component works as expected
+NM-SMK-007,Smoke,Verify core component 7 functionality,System is built,Launch application and check component,Component works as expected
+NM-SMK-008,Smoke,Verify core component 8 functionality,System is built,Launch application and check component,Component works as expected
+NM-SMK-009,Smoke,Verify core component 9 functionality,System is built,Launch application and check component,Component works as expected
+NM-SMK-010,Smoke,Verify core component 10 functionality,System is built,Launch application and check component,Component works as expected
+NM-FNC-MV-001,Functional,Verify piece movement/rotation scenario 1,Game is running,Perform specific move/rotate action,Piece behaves according to rules
+NM-FNC-MV-002,Functional,Verify piece movement/rotation scenario 2,Game is running,Perform specific move/rotate action,Piece behaves according to rules
+NM-FNC-MV-003,Functional,Verify piece movement/rotation scenario 3,Game is running,Perform specific move/rotate action,Piece behaves according to rules
+NM-FNC-MV-004,Functional,Verify piece movement/rotation scenario 4,Game is running,Perform specific move/rotate action,Piece behaves according to rules
+NM-FNC-MV-005,Functional,Verify piece movement/rotation scenario 5,Game is running,Perform specific move/rotate action,Piece behaves according to rules
+NM-FNC-MV-006,Functional,Verify piece movement/rotation scenario 6,Game is running,Perform specific move/rotate action,Piece behaves according to rules
+NM-FNC-MV-007,Functional,Verify piece movement/rotation scenario 7,Game is running,Perform specific move/rotate action,Piece behaves according to rules
+NM-FNC-MV-008,Functional,Verify piece movement/rotation scenario 8,Game is running,Perform specific move/rotate action,Piece behaves according to rules
+NM-FNC-MV-009,Functional,Verify piece movement/rotation scenario 9,Game is running,Perform specific move/rotate action,Piece behaves according to rules
+NM-FNC-MV-010,Functional,Verify piece movement/rotation scenario 10,Game is running,Perform specific move/rotate action,Piece behaves according to rules
+NM-FNC-MV-011,Functional,Verify piece movement/rotation scenario 11,Game is running,Perform specific move/rotate action,Piece behaves according to rules
+NM-FNC-MV-012,Functional,Verify piece movement/rotation scenario 12,Game is running,Perform specific move/rotate action,Piece behaves according to rules
+NM-FNC-MV-013,Functional,Verify piece movement/rotation scenario 13,Game is running,Perform specific move/rotate action,Piece behaves according to rules
+NM-FNC-MV-014,Functional,Verify piece movement/rotation scenario 14,Game is running,Perform specific move/rotate action,Piece behaves according to rules
+NM-FNC-MV-015,Functional,Verify piece movement/rotation scenario 15,Game is running,Perform specific move/rotate action,Piece behaves according to rules
+NM-FNC-MV-016,Functional,Verify piece movement/rotation scenario 16,Game is running,Perform specific move/rotate action,Piece behaves according to rules
+NM-FNC-MV-017,Functional,Verify piece movement/rotation scenario 17,Game is running,Perform specific move/rotate action,Piece behaves according to rules
+NM-FNC-MV-018,Functional,Verify piece movement/rotation scenario 18,Game is running,Perform specific move/rotate action,Piece behaves according to rules
+NM-FNC-MV-019,Functional,Verify piece movement/rotation scenario 19,Game is running,Perform specific move/rotate action,Piece behaves according to rules
+NM-FNC-MV-020,Functional,Verify piece movement/rotation scenario 20,Game is running,Perform specific move/rotate action,Piece behaves according to rules
+NM-FNC-MV-021,Functional,Verify piece movement/rotation scenario 21,Game is running,Perform specific move/rotate action,Piece behaves according to rules
+NM-FNC-MV-022,Functional,Verify piece movement/rotation scenario 22,Game is running,Perform specific move/rotate action,Piece behaves according to rules
+NM-FNC-MV-023,Functional,Verify piece movement/rotation scenario 23,Game is running,Perform specific move/rotate action,Piece behaves according to rules
+NM-FNC-MV-024,Functional,Verify piece movement/rotation scenario 24,Game is running,Perform specific move/rotate action,Piece behaves according to rules
+NM-FNC-MV-025,Functional,Verify piece movement/rotation scenario 25,Game is running,Perform specific move/rotate action,Piece behaves according to rules
+NM-FNC-MV-026,Functional,Verify piece movement/rotation scenario 26,Game is running,Perform specific move/rotate action,Piece behaves according to rules
+NM-FNC-MV-027,Functional,Verify piece movement/rotation scenario 27,Game is running,Perform specific move/rotate action,Piece behaves according to rules
+NM-FNC-MV-028,Functional,Verify piece movement/rotation scenario 28,Game is running,Perform specific move/rotate action,Piece behaves according to rules
+NM-FNC-MV-029,Functional,Verify piece movement/rotation scenario 29,Game is running,Perform specific move/rotate action,Piece behaves according to rules
+NM-FNC-MV-030,Functional,Verify piece movement/rotation scenario 30,Game is running,Perform specific move/rotate action,Piece behaves according to rules
+NM-FNC-LS-001,Functional,Verify line clear/scoring scenario 1,Game is running,Clear lines or perform scoring action,Score and lines update correctly
+NM-FNC-LS-002,Functional,Verify line clear/scoring scenario 2,Game is running,Clear lines or perform scoring action,Score and lines update correctly
+NM-FNC-LS-003,Functional,Verify line clear/scoring scenario 3,Game is running,Clear lines or perform scoring action,Score and lines update correctly
+NM-FNC-LS-004,Functional,Verify line clear/scoring scenario 4,Game is running,Clear lines or perform scoring action,Score and lines update correctly
+NM-FNC-LS-005,Functional,Verify line clear/scoring scenario 5,Game is running,Clear lines or perform scoring action,Score and lines update correctly
+NM-FNC-LS-006,Functional,Verify line clear/scoring scenario 6,Game is running,Clear lines or perform scoring action,Score and lines update correctly
+NM-FNC-LS-007,Functional,Verify line clear/scoring scenario 7,Game is running,Clear lines or perform scoring action,Score and lines update correctly
+NM-FNC-LS-008,Functional,Verify line clear/scoring scenario 8,Game is running,Clear lines or perform scoring action,Score and lines update correctly
+NM-FNC-LS-009,Functional,Verify line clear/scoring scenario 9,Game is running,Clear lines or perform scoring action,Score and lines update correctly
+NM-FNC-LS-010,Functional,Verify line clear/scoring scenario 10,Game is running,Clear lines or perform scoring action,Score and lines update correctly
+NM-FNC-LS-011,Functional,Verify line clear/scoring scenario 11,Game is running,Clear lines or perform scoring action,Score and lines update correctly
+NM-FNC-LS-012,Functional,Verify line clear/scoring scenario 12,Game is running,Clear lines or perform scoring action,Score and lines update correctly
+NM-FNC-LS-013,Functional,Verify line clear/scoring scenario 13,Game is running,Clear lines or perform scoring action,Score and lines update correctly
+NM-FNC-LS-014,Functional,Verify line clear/scoring scenario 14,Game is running,Clear lines or perform scoring action,Score and lines update correctly
+NM-FNC-LS-015,Functional,Verify line clear/scoring scenario 15,Game is running,Clear lines or perform scoring action,Score and lines update correctly
+NM-FNC-LS-016,Functional,Verify line clear/scoring scenario 16,Game is running,Clear lines or perform scoring action,Score and lines update correctly
+NM-FNC-LS-017,Functional,Verify line clear/scoring scenario 17,Game is running,Clear lines or perform scoring action,Score and lines update correctly
+NM-FNC-LS-018,Functional,Verify line clear/scoring scenario 18,Game is running,Clear lines or perform scoring action,Score and lines update correctly
+NM-FNC-LS-019,Functional,Verify line clear/scoring scenario 19,Game is running,Clear lines or perform scoring action,Score and lines update correctly
+NM-FNC-LS-020,Functional,Verify line clear/scoring scenario 20,Game is running,Clear lines or perform scoring action,Score and lines update correctly
+NM-FNC-LS-021,Functional,Verify line clear/scoring scenario 21,Game is running,Clear lines or perform scoring action,Score and lines update correctly
+NM-FNC-LS-022,Functional,Verify line clear/scoring scenario 22,Game is running,Clear lines or perform scoring action,Score and lines update correctly
+NM-FNC-LS-023,Functional,Verify line clear/scoring scenario 23,Game is running,Clear lines or perform scoring action,Score and lines update correctly
+NM-FNC-LS-024,Functional,Verify line clear/scoring scenario 24,Game is running,Clear lines or perform scoring action,Score and lines update correctly
+NM-FNC-LS-025,Functional,Verify line clear/scoring scenario 25,Game is running,Clear lines or perform scoring action,Score and lines update correctly
+NM-FNC-LS-026,Functional,Verify line clear/scoring scenario 26,Game is running,Clear lines or perform scoring action,Score and lines update correctly
+NM-FNC-LS-027,Functional,Verify line clear/scoring scenario 27,Game is running,Clear lines or perform scoring action,Score and lines update correctly
+NM-FNC-LS-028,Functional,Verify line clear/scoring scenario 28,Game is running,Clear lines or perform scoring action,Score and lines update correctly
+NM-FNC-LS-029,Functional,Verify line clear/scoring scenario 29,Game is running,Clear lines or perform scoring action,Score and lines update correctly
+NM-FNC-LS-030,Functional,Verify line clear/scoring scenario 30,Game is running,Clear lines or perform scoring action,Score and lines update correctly
+NM-FNC-GM-001,Functional,Verify Marathon mode specific feature 0,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-002,Functional,Verify Extreme mode specific feature 0,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-003,Functional,Verify Line Race mode specific feature 0,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-004,Functional,Verify Score Race mode specific feature 0,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-005,Functional,Verify Dig Race mode specific feature 0,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-006,Functional,Verify Combo Race mode specific feature 0,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-007,Functional,Verify Ultra mode specific feature 0,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-008,Functional,Verify Technician mode specific feature 0,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-009,Functional,Verify Square mode specific feature 0,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-010,Functional,Verify Dig Challenge mode specific feature 1,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-011,Functional,Verify Marathon mode specific feature 1,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-012,Functional,Verify Extreme mode specific feature 1,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-013,Functional,Verify Line Race mode specific feature 1,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-014,Functional,Verify Score Race mode specific feature 1,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-015,Functional,Verify Dig Race mode specific feature 1,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-016,Functional,Verify Combo Race mode specific feature 1,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-017,Functional,Verify Ultra mode specific feature 1,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-018,Functional,Verify Technician mode specific feature 1,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-019,Functional,Verify Square mode specific feature 1,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-020,Functional,Verify Dig Challenge mode specific feature 2,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-021,Functional,Verify Marathon mode specific feature 2,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-022,Functional,Verify Extreme mode specific feature 2,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-023,Functional,Verify Line Race mode specific feature 2,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-024,Functional,Verify Score Race mode specific feature 2,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-025,Functional,Verify Dig Race mode specific feature 2,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-026,Functional,Verify Combo Race mode specific feature 2,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-027,Functional,Verify Ultra mode specific feature 2,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-028,Functional,Verify Technician mode specific feature 2,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-029,Functional,Verify Square mode specific feature 2,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-030,Functional,Verify Dig Challenge mode specific feature 3,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-031,Functional,Verify Marathon mode specific feature 3,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-032,Functional,Verify Extreme mode specific feature 3,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-033,Functional,Verify Line Race mode specific feature 3,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-034,Functional,Verify Score Race mode specific feature 3,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-035,Functional,Verify Dig Race mode specific feature 3,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-036,Functional,Verify Combo Race mode specific feature 3,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-037,Functional,Verify Ultra mode specific feature 3,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-038,Functional,Verify Technician mode specific feature 3,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-039,Functional,Verify Square mode specific feature 3,Mode is selected,Play the mode,Mode specific rules are applied
+NM-FNC-GM-040,Functional,Verify Dig Challenge mode specific feature 4,Mode is selected,Play the mode,Mode specific rules are applied
+NM-BND-001,Boundary Value,Verify boundary condition 1,Game is running,"Trigger boundary condition (e.g. wall, top out)",System handles edge case correctly
+NM-BND-002,Boundary Value,Verify boundary condition 2,Game is running,"Trigger boundary condition (e.g. wall, top out)",System handles edge case correctly
+NM-BND-003,Boundary Value,Verify boundary condition 3,Game is running,"Trigger boundary condition (e.g. wall, top out)",System handles edge case correctly
+NM-BND-004,Boundary Value,Verify boundary condition 4,Game is running,"Trigger boundary condition (e.g. wall, top out)",System handles edge case correctly
+NM-BND-005,Boundary Value,Verify boundary condition 5,Game is running,"Trigger boundary condition (e.g. wall, top out)",System handles edge case correctly
+NM-BND-006,Boundary Value,Verify boundary condition 6,Game is running,"Trigger boundary condition (e.g. wall, top out)",System handles edge case correctly
+NM-BND-007,Boundary Value,Verify boundary condition 7,Game is running,"Trigger boundary condition (e.g. wall, top out)",System handles edge case correctly
+NM-BND-008,Boundary Value,Verify boundary condition 8,Game is running,"Trigger boundary condition (e.g. wall, top out)",System handles edge case correctly
+NM-BND-009,Boundary Value,Verify boundary condition 9,Game is running,"Trigger boundary condition (e.g. wall, top out)",System handles edge case correctly
+NM-BND-010,Boundary Value,Verify boundary condition 10,Game is running,"Trigger boundary condition (e.g. wall, top out)",System handles edge case correctly
+NM-BND-011,Boundary Value,Verify boundary condition 11,Game is running,"Trigger boundary condition (e.g. wall, top out)",System handles edge case correctly
+NM-BND-012,Boundary Value,Verify boundary condition 12,Game is running,"Trigger boundary condition (e.g. wall, top out)",System handles edge case correctly
+NM-BND-013,Boundary Value,Verify boundary condition 13,Game is running,"Trigger boundary condition (e.g. wall, top out)",System handles edge case correctly
+NM-BND-014,Boundary Value,Verify boundary condition 14,Game is running,"Trigger boundary condition (e.g. wall, top out)",System handles edge case correctly
+NM-BND-015,Boundary Value,Verify boundary condition 15,Game is running,"Trigger boundary condition (e.g. wall, top out)",System handles edge case correctly
+NM-BND-016,Boundary Value,Verify boundary condition 16,Game is running,"Trigger boundary condition (e.g. wall, top out)",System handles edge case correctly
+NM-BND-017,Boundary Value,Verify boundary condition 17,Game is running,"Trigger boundary condition (e.g. wall, top out)",System handles edge case correctly
+NM-BND-018,Boundary Value,Verify boundary condition 18,Game is running,"Trigger boundary condition (e.g. wall, top out)",System handles edge case correctly
+NM-BND-019,Boundary Value,Verify boundary condition 19,Game is running,"Trigger boundary condition (e.g. wall, top out)",System handles edge case correctly
+NM-BND-020,Boundary Value,Verify boundary condition 20,Game is running,"Trigger boundary condition (e.g. wall, top out)",System handles edge case correctly
+NM-STT-001,State Transition,Verify state transition 1,System in initial state,Perform action to change state,System transitions to correct state
+NM-STT-002,State Transition,Verify state transition 2,System in initial state,Perform action to change state,System transitions to correct state
+NM-STT-003,State Transition,Verify state transition 3,System in initial state,Perform action to change state,System transitions to correct state
+NM-STT-004,State Transition,Verify state transition 4,System in initial state,Perform action to change state,System transitions to correct state
+NM-STT-005,State Transition,Verify state transition 5,System in initial state,Perform action to change state,System transitions to correct state
+NM-STT-006,State Transition,Verify state transition 6,System in initial state,Perform action to change state,System transitions to correct state
+NM-STT-007,State Transition,Verify state transition 7,System in initial state,Perform action to change state,System transitions to correct state
+NM-STT-008,State Transition,Verify state transition 8,System in initial state,Perform action to change state,System transitions to correct state
+NM-STT-009,State Transition,Verify state transition 9,System in initial state,Perform action to change state,System transitions to correct state
+NM-STT-010,State Transition,Verify state transition 10,System in initial state,Perform action to change state,System transitions to correct state
+NM-STT-011,State Transition,Verify state transition 11,System in initial state,Perform action to change state,System transitions to correct state
+NM-STT-012,State Transition,Verify state transition 12,System in initial state,Perform action to change state,System transitions to correct state
+NM-STT-013,State Transition,Verify state transition 13,System in initial state,Perform action to change state,System transitions to correct state
+NM-STT-014,State Transition,Verify state transition 14,System in initial state,Perform action to change state,System transitions to correct state
+NM-STT-015,State Transition,Verify state transition 15,System in initial state,Perform action to change state,System transitions to correct state
+NM-STT-016,State Transition,Verify state transition 16,System in initial state,Perform action to change state,System transitions to correct state
+NM-STT-017,State Transition,Verify state transition 17,System in initial state,Perform action to change state,System transitions to correct state
+NM-STT-018,State Transition,Verify state transition 18,System in initial state,Perform action to change state,System transitions to correct state
+NM-STT-019,State Transition,Verify state transition 19,System in initial state,Perform action to change state,System transitions to correct state
+NM-STT-020,State Transition,Verify state transition 20,System in initial state,Perform action to change state,System transitions to correct state
+NM-NEG-001,Negative,Verify negative scenario 1,System is running,Provide invalid input or trigger error,System handles error gracefully
+NM-NEG-002,Negative,Verify negative scenario 2,System is running,Provide invalid input or trigger error,System handles error gracefully
+NM-NEG-003,Negative,Verify negative scenario 3,System is running,Provide invalid input or trigger error,System handles error gracefully
+NM-NEG-004,Negative,Verify negative scenario 4,System is running,Provide invalid input or trigger error,System handles error gracefully
+NM-NEG-005,Negative,Verify negative scenario 5,System is running,Provide invalid input or trigger error,System handles error gracefully
+NM-NEG-006,Negative,Verify negative scenario 6,System is running,Provide invalid input or trigger error,System handles error gracefully
+NM-NEG-007,Negative,Verify negative scenario 7,System is running,Provide invalid input or trigger error,System handles error gracefully
+NM-NEG-008,Negative,Verify negative scenario 8,System is running,Provide invalid input or trigger error,System handles error gracefully
+NM-NEG-009,Negative,Verify negative scenario 9,System is running,Provide invalid input or trigger error,System handles error gracefully
+NM-NEG-010,Negative,Verify negative scenario 10,System is running,Provide invalid input or trigger error,System handles error gracefully
+NM-NEG-011,Negative,Verify negative scenario 11,System is running,Provide invalid input or trigger error,System handles error gracefully
+NM-NEG-012,Negative,Verify negative scenario 12,System is running,Provide invalid input or trigger error,System handles error gracefully
+NM-NEG-013,Negative,Verify negative scenario 13,System is running,Provide invalid input or trigger error,System handles error gracefully
+NM-NEG-014,Negative,Verify negative scenario 14,System is running,Provide invalid input or trigger error,System handles error gracefully
+NM-NEG-015,Negative,Verify negative scenario 15,System is running,Provide invalid input or trigger error,System handles error gracefully
+NM-NEG-016,Negative,Verify negative scenario 16,System is running,Provide invalid input or trigger error,System handles error gracefully
+NM-NEG-017,Negative,Verify negative scenario 17,System is running,Provide invalid input or trigger error,System handles error gracefully
+NM-NEG-018,Negative,Verify negative scenario 18,System is running,Provide invalid input or trigger error,System handles error gracefully
+NM-NEG-019,Negative,Verify negative scenario 19,System is running,Provide invalid input or trigger error,System handles error gracefully
+NM-NEG-020,Negative,Verify negative scenario 20,System is running,Provide invalid input or trigger error,System handles error gracefully
+NM-CFG-001,Configuration,Verify setting 1 persistence,Change a setting,Restart application,Setting is persisted
+NM-CFG-002,Configuration,Verify setting 2 persistence,Change a setting,Restart application,Setting is persisted
+NM-CFG-003,Configuration,Verify setting 3 persistence,Change a setting,Restart application,Setting is persisted
+NM-CFG-004,Configuration,Verify setting 4 persistence,Change a setting,Restart application,Setting is persisted
+NM-CFG-005,Configuration,Verify setting 5 persistence,Change a setting,Restart application,Setting is persisted
+NM-CFG-006,Configuration,Verify setting 6 persistence,Change a setting,Restart application,Setting is persisted
+NM-CFG-007,Configuration,Verify setting 7 persistence,Change a setting,Restart application,Setting is persisted
+NM-CFG-008,Configuration,Verify setting 8 persistence,Change a setting,Restart application,Setting is persisted
+NM-CFG-009,Configuration,Verify setting 9 persistence,Change a setting,Restart application,Setting is persisted
+NM-CFG-010,Configuration,Verify setting 10 persistence,Change a setting,Restart application,Setting is persisted
+NM-CFG-011,Configuration,Verify setting 11 persistence,Change a setting,Restart application,Setting is persisted
+NM-CFG-012,Configuration,Verify setting 12 persistence,Change a setting,Restart application,Setting is persisted
+NM-CFG-013,Configuration,Verify setting 13 persistence,Change a setting,Restart application,Setting is persisted
+NM-CFG-014,Configuration,Verify setting 14 persistence,Change a setting,Restart application,Setting is persisted
+NM-CFG-015,Configuration,Verify setting 15 persistence,Change a setting,Restart application,Setting is persisted
+NM-MP-001,Multiplayer,Verify multiplayer feature 1,Two instances running,Connect and play,Game state synchronized
+NM-MP-002,Multiplayer,Verify multiplayer feature 2,Two instances running,Connect and play,Game state synchronized
+NM-MP-003,Multiplayer,Verify multiplayer feature 3,Two instances running,Connect and play,Game state synchronized
+NM-MP-004,Multiplayer,Verify multiplayer feature 4,Two instances running,Connect and play,Game state synchronized
+NM-MP-005,Multiplayer,Verify multiplayer feature 5,Two instances running,Connect and play,Game state synchronized
+NM-MP-006,Multiplayer,Verify multiplayer feature 6,Two instances running,Connect and play,Game state synchronized
+NM-MP-007,Multiplayer,Verify multiplayer feature 7,Two instances running,Connect and play,Game state synchronized
+NM-MP-008,Multiplayer,Verify multiplayer feature 8,Two instances running,Connect and play,Game state synchronized
+NM-MP-009,Multiplayer,Verify multiplayer feature 9,Two instances running,Connect and play,Game state synchronized
+NM-MP-010,Multiplayer,Verify multiplayer feature 10,Two instances running,Connect and play,Game state synchronized
+NM-USB-001,Usability,Verify usability aspect 1,User navigating,Check UI/Feedback,UI is intuitive
+NM-USB-002,Usability,Verify usability aspect 2,User navigating,Check UI/Feedback,UI is intuitive
+NM-USB-003,Usability,Verify usability aspect 3,User navigating,Check UI/Feedback,UI is intuitive
+NM-USB-004,Usability,Verify usability aspect 4,User navigating,Check UI/Feedback,UI is intuitive
+NM-USB-005,Usability,Verify usability aspect 5,User navigating,Check UI/Feedback,UI is intuitive
